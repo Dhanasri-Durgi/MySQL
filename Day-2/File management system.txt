@@ -1,0 +1,27 @@
+File management system:
+A File Management System (FMS) is a system used by an operating system to create, store, organize, access, modify, rename, copy, move, and delete files and folders on a storage device.
+
+Features:
+1.File creation
+2.File storage
+3.File retrieval
+4.File modification
+5.File Deletion
+6.File renaming
+7.Copying files
+8.Moving files
+9.File security and permissions
+10.File sharing
+11.Backup and recovery 
+
+
+
+Drawbacks:
+1.Data redundancy
+2.Data Inconsistency: changes in one page doesn't reflect some other
+3.Data security
+4.Data sharing
+5.no relation between the data 
+6.Backup and recovery
+7.Lack of query language
+8.scalability issues

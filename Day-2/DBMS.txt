@@ -1,0 +1,8 @@
+Database:
+Database is an organized collection of data so that we can create, access, update, and delete the data
+
+Management system:
+A Management System is an organized approach used to plan, organize, control, monitor, and manage resources or activities to achieve a specific goal.
+
+DBMS:
+A Database Management System (DBMS) is software that allows users to create, store, organize, retrieve, update, and manage data in a database efficiently.
