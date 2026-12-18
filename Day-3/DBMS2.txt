@@ -1,0 +1,40 @@
+Cell or field 
+
+Record : a row of cells are called as records
+
+Table : collection of records are called as tables
+
+Database :collection of tables are called as database
+
+
+Features/Functionalities of DBMS:
+1.Data storage management : we can manage the data through tables properly
+2.Data retrieval : using query language
+3.Data manipulation : create, delete, update
+4.Data security and authorization : provides authorization where multiple users will work on same data
+5.Data integrity and consistency
+6.Backup and Recovery
+7.Concurrency: multiple users can work on same data
+8.Data independency : external changes will not affect the internal data
+
+
+Advantages of DBMS:
+1.Data redundancy is reduced and includes data sharing
+2.Enhanced security
+3.Better data consistency
+4.Support for data relations : using primary and foreign keys
+5.Scalability 
+
+
+Types of DBMS:
+1.Relational Database Management System(RDBMS): Data will be fitted in rows and columns
+2.NoSQL DBMS: we will use it when data cannot be fitted into the tables ex: Cassandra, mongo DB
+3.Hierarichal DBMS : used when data is in Trees format
+4.Network DBMS : used when data is in graphs format
+
+
+Data models:
+1.Hierarichal model
+2.Network model
+3.Relational data model
+4.Object-oriented model

@@ -1,0 +1,27 @@
+SQL stands for Structured Query Language, it is a standard programming language used to communicate with relational databases. It is used to store, retrieve, insert, update, and delete data in a database.
+
+
+Features:
+1.Data Definition Language(DDL)
+2.Data Manipulation Language(DML)
+3.Data Query Language(DQL)
+4.Data Control Language(DCL)
+5.Transaction Control Language(TCL)
+6.High-level declarative language
+7.Portable/platform independent
+8.Joins and Relations
+9.Scalable : can handle large amount of data
+10.Security
+11.Triggers: we can automate the query
+12.Views: temporary tables
+13.Indexes: used to increase the query performance
+14.Function
+15.Analytic functions
+16.Supports JSON format
+
+SQL Categories or sub-languages:
+1.Data Definition Language: create ,alter, drop, truncate deals with structure of the table
+2.Data Manipulation Language: insert, update, delete deals with the data in the table
+3.Data Query Language: select deals with the retrieval of the data 
+4.Data Control Language: grant, revoke is used to control the access to the users
+5.Transaction Control Language 
